@@ -1,0 +1,93 @@
+<svg viewBox="0 0 580 300" width="580" height="300" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#16C60C"/><stop offset="0.55" stop-color="#3B78FF"/><stop offset="1" stop-color="#C50F1F"/>
+</linearGradient>
+<linearGradient id="titleg" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#16C60C"/><stop offset="0.6" stop-color="#7DF56F"/><stop offset="1" stop-color="#9BB8FF"/>
+</linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#16C60C" stop-opacity="0"/><stop offset="1" stop-color="#16C60C" stop-opacity="0.35"/>
+</linearGradient>
+<linearGradient id="bscan" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#3B78FF" stop-opacity="0"/><stop offset="1" stop-color="#3B78FF" stop-opacity="0.3"/>
+</linearGradient>
+<radialGradient id="holo"><stop offset="0" stop-color="#3B78FF" stop-opacity="0.35"/><stop offset="1" stop-color="#3B78FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#16C60C" stop-opacity="0.22"/><stop offset="1" stop-color="#16C60C" stop-opacity="0"/></radialGradient>
+<radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+  <stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.5"/>
+</radialGradient>
+<pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity="0.35"/></pattern>
+<pattern id="hex" width="24" height="41.6" patternUnits="userSpaceOnUse">
+  <path d="M12,0 L24,6.93 L24,20.8 L12,27.7 L0,20.8 L0,6.93 Z M12,27.7 L12,41.6" fill="none" stroke="#16C60C" stroke-opacity="0.06"/>
+</pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="neonglow" x="-20%" y="-50%" width="140%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+
+</defs>
+<rect width="580" height="300" rx="8" fill="#010401"/>
+<rect width="580" height="300" rx="8" fill="url(#hex)"/>
+<rect x="10" y="10" width="560" height="280" fill="#020A02" fill-opacity="0.93" stroke="#3B78FF" stroke-width="1.4"/>
+<rect x="10" y="10" width="560" height="22" fill="#3B78FF" fill-opacity="0.14"/>
+<line x1="10" y1="32" x2="570" y2="32" stroke="#3B78FF" stroke-width="1"/>
+<rect x="18" y="17" width="8" height="8" fill="none" stroke="#3B78FF"/><rect x="20.5" y="19.5" width="3" height="3" fill="#3B78FF"/>
+<g stroke="#3B78FF" stroke-width="1.4"><line x1="540" y1="25" x2="548" y2="25"/><path d="M555,17 l8,8 M563,17 l-8,8"/></g>
+<text x="290.0" y="25" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#3B78FF" text-anchor="middle" font-weight="700" letter-spacing="1">Language Core<tspan fill="#5E9A57" font-weight="400"> :: byte analysis</tspan></text>
+<path d="M5,19 L5,5 L19,5" fill="none" stroke="#3B78FF" stroke-width="1.6" opacity="0.9"/>
+<path d="M575,19 L575,5 L561,5" fill="none" stroke="#3B78FF" stroke-width="1.6" opacity="0.9"/>
+<path d="M5,281 L5,295 L19,295" fill="none" stroke="#3B78FF" stroke-width="1.6" opacity="0.9"/>
+<path d="M575,281 L575,295 L561,295" fill="none" stroke="#3B78FF" stroke-width="1.6" opacity="0.9"/>
+<circle cx="112" cy="150" r="78" fill="url(#holo)"/>
+<g><path d="M112.0,78.0 A72,72 0 0,1 167.2,103.7" fill="none" stroke="#3B78FF" stroke-width="3"/><path d="M174.4,186.0 A72,72 0 0,1 124.5,220.9" fill="none" stroke="#3B78FF" stroke-width="3"/><path d="M49.6,186.0 A72,72 0 0,1 44.3,125.4" fill="none" stroke="#3B78FF" stroke-width="3"/><animateTransform attributeName="transform" type="rotate" from="360 112 150" to="0 112 150" dur="14s" repeatCount="indefinite"/></g>
+<circle cx="112" cy="150" r="67" fill="none" stroke="#16C60C" stroke-opacity="0.6" stroke-dasharray="1.5 4"><animateTransform attributeName="transform" type="rotate" from="0 112 150" to="360 112 150" dur="30s" repeatCount="indefinite"/></circle>
+<g filter="url(#softglow)"><path d="M112.8,94.0 A56,56 0 1,1 93.8,97.0" fill="none" stroke="#16C60C" stroke-width="14"/><path d="M95.3,96.5 A56,56 0 0,1 99.3,95.5" fill="none" stroke="#3B78FF" stroke-width="14"/><path d="M100.8,95.1 A56,56 0 0,1 103.3,94.7" fill="none" stroke="#FF4D5E" stroke-width="14"/><path d="M104.9,94.5 A56,56 0 0,1 106.3,94.3" fill="none" stroke="#7DF56F" stroke-width="14"/><path d="M107.9,94.2 A56,56 0 0,1 108.5,94.1" fill="none" stroke="#9BB8FF" stroke-width="14"/><path d="M110.0,94.0 A56,56 0 0,1 110.1,94.0" fill="none" stroke="#C50F1F" stroke-width="14"/><animateTransform attributeName="transform" type="rotate" from="0 112 150" to="360 112 150" dur="40s" repeatCount="indefinite"/></g>
+<circle cx="112" cy="150" r="44" fill="#010401" stroke="#3B78FF" stroke-opacity="0.5"/>
+<text x="112" y="146" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#7DF56F" text-anchor="middle" font-weight="800">Python</text>
+<text x="112" y="164" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="14" fill="#9BB8FF" text-anchor="middle" font-weight="800">95.0%</text>
+<text x="112" y="242" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="9" fill="#5E9A57" text-anchor="middle" letter-spacing="1">21 LANGUAGES DETECTED</text>
+<rect x="210" y="44" width="7" height="7" fill="#16C60C"/>
+<text x="223" y="52" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">Python</text>
+<text x="552" y="52" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#16C60C" text-anchor="end" font-weight="700">95.0%</text>
+<rect x="210" y="57" width="342" height="4" fill="#16C60C" opacity="0.12"/><rect x="210" y="57" width="0" height="4" fill="#16C60C"><animate attributeName="width" to="324.8" begin="0.40s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="72" width="7" height="7" fill="#3B78FF"/>
+<text x="223" y="80" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">JavaScript</text>
+<text x="552" y="80" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#3B78FF" text-anchor="end" font-weight="700">1.6%</text>
+<rect x="210" y="85" width="342" height="4" fill="#3B78FF" opacity="0.12"/><rect x="210" y="85" width="0" height="4" fill="#3B78FF"><animate attributeName="width" to="5.6" begin="0.55s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="100" width="7" height="7" fill="#FF4D5E"/>
+<text x="223" y="108" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">HTML</text>
+<text x="552" y="108" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#FF4D5E" text-anchor="end" font-weight="700">1.2%</text>
+<rect x="210" y="113" width="342" height="4" fill="#FF4D5E" opacity="0.12"/><rect x="210" y="113" width="0" height="4" fill="#FF4D5E"><animate attributeName="width" to="4.0" begin="0.70s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="128" width="7" height="7" fill="#7DF56F"/>
+<text x="223" y="136" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">CSS</text>
+<text x="552" y="136" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#7DF56F" text-anchor="end" font-weight="700">0.9%</text>
+<rect x="210" y="141" width="342" height="4" fill="#7DF56F" opacity="0.12"/><rect x="210" y="141" width="0" height="4" fill="#7DF56F"><animate attributeName="width" to="2.9" begin="0.85s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="156" width="7" height="7" fill="#9BB8FF"/>
+<text x="223" y="164" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">C++</text>
+<text x="552" y="164" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#9BB8FF" text-anchor="end" font-weight="700">0.6%</text>
+<rect x="210" y="169" width="342" height="4" fill="#9BB8FF" opacity="0.12"/><rect x="210" y="169" width="0" height="4" fill="#9BB8FF"><animate attributeName="width" to="2.1" begin="1.00s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="184" width="7" height="7" fill="#C50F1F"/>
+<text x="223" y="192" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">TypeScript</text>
+<text x="552" y="192" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C50F1F" text-anchor="end" font-weight="700">0.5%</text>
+<rect x="210" y="197" width="342" height="4" fill="#C50F1F" opacity="0.12"/><rect x="210" y="197" width="0" height="4" fill="#C50F1F"><animate attributeName="width" to="2.0" begin="1.15s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="212" width="7" height="7" fill="#0E7A08"/>
+<text x="223" y="220" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">C</text>
+<text x="552" y="220" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#0E7A08" text-anchor="end" font-weight="700">0.3%</text>
+<rect x="210" y="225" width="342" height="4" fill="#0E7A08" opacity="0.12"/><rect x="210" y="225" width="0" height="4" fill="#0E7A08"><animate attributeName="width" to="2.0" begin="1.30s" dur="0.6s" fill="freeze"/></rect>
+<rect x="210" y="240" width="7" height="7" fill="#1E3F8A"/>
+<text x="223" y="248" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#C9F7C4" font-weight="700">Cython</text>
+<text x="552" y="248" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#1E3F8A" text-anchor="end" font-weight="700">0.1%</text>
+<rect x="210" y="253" width="342" height="4" fill="#1E3F8A" opacity="0.12"/><rect x="210" y="253" width="0" height="4" fill="#1E3F8A"><animate attributeName="width" to="2.0" begin="1.45s" dur="0.6s" fill="freeze"/></rect>
+<rect width="580" height="300" rx="8" fill="url(#scanlines)"/>
+<rect width="580" height="300" rx="8" fill="url(#vignette)"/>
+<rect x="0" y="0" width="580" height="120" fill="url(#bscan)" opacity="0.25"><animate attributeName="y" values="-120;300" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="412" y="250" width="69" height="2.3" fill="#3B78FF" opacity="0"><animate attributeName="opacity" values="0;0.5;0" keyTimes="0;0.676;0.686" dur="7.7s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="264" y="108" width="181" height="4.3" fill="#3B78FF" opacity="0"><animate attributeName="opacity" values="0;0.5;0" keyTimes="0;0.900;0.910" dur="7.6s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="374" y="217" width="161" height="3.5" fill="#C50F1F" opacity="0"><animate attributeName="opacity" values="0;0.5;0" keyTimes="0;0.477;0.487" dur="8.6s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect width="580" height="300" rx="8" fill="#000" opacity="0"><animate attributeName="opacity" values="0;0.12;0;0.06;0" keyTimes="0;0.6;0.61;0.63;0.64" dur="7s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="0.5" y="0.5" width="579" height="299" rx="8" fill="none" stroke="url(#neon)" stroke-opacity="0.8"/>
+</svg>
